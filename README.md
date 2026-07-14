@@ -1,5 +1,5 @@
-# 💫 About Me:
-  Hi, I'm Sneha 
+
+  Hi, I'm Sneha Dubey
 
 
 ## 🌐 Socials:
